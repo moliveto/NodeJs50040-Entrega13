@@ -17,7 +17,7 @@
     "cookie-parser": "^1.4.6",
     "cross-env": "^7.0.3",
     "dotenv": "^16.0.3",
-    "express": "^4.18.2",
+    "express": "^4.22.1",
     "express-routemap": "^1.6.0",
     "mongoose": "^6.10.3",
     "mongoose-paginate-v2": "^1.7.1",
